@@ -287,3 +287,72 @@ body {
     display: none;
   }
 }
+
+/* ---------- CUSTOM TABLES ---------- */
+.table-container {
+  margin-top: 30px;
+}
+
+.table-card {
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  padding: 25px;
+  box-sizing: border-box;
+  border: 1px solid #d2d2d3;
+  border-radius: 5px;
+  box-shadow: 0 6px 7px -4px rgba(0, 0, 0, 0.2);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.data-table thead th {
+  background-color: #f2f2f2;
+  font-weight: 600;
+}
+
+.data-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.data-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-diterima {
+  background-color: #367952; /* Warna hijau dari CSS Anda */
+}
+
+.status-pending {
+  background-color: #f5b74f; /* Warna oranye dari CSS Anda */
+}
+
+.status-ditolak {
+  background-color: #cc3c43; /* Warna merah dari CSS Anda */
+}
+/* Tambahkan ini di akhir file style.css */
+.sidebar-brand-link {
+  text-decoration: none;
+  color: #9799ab; /* Warna teks asli di sidebar */
+}
+.sidebar-brand-link:hover {
+  color: #ffffff; /* Warna teks saat kursor di atasnya */
+}
